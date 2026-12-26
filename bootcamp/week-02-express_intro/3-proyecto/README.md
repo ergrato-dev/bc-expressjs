@@ -1,5 +1,11 @@
 # Proyecto Semana 02 — Servidor Express con CRUD completo
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Aplicar todo lo aprendido en la semana 02 para construir una API REST con Express 5 y TypeScript sobre tu **dominio asignado**: gestión de recursos con operaciones CRUD, middlewares personalizados y manejo correcto de códigos HTTP.

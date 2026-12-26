@@ -1,5 +1,11 @@
 # 🧪 Proyecto Semana 09: Testing de API REST
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Implementar una suite completa de tests para la API del dominio que te fue asignado. Al finalizar, tu API debe tener cobertura de tests ≥ 80% con Jest, incluyendo unit tests para servicios e integration tests para rutas HTTP.

@@ -1,5 +1,11 @@
 # Proyecto Semana 06 — API REST con MongoDB + Mongoose
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Construir una API REST completa usando Express 5, TypeScript, Mongoose y MongoDB. La API debe incluir al menos **dos entidades relacionadas** con `populate()`, paginación, manejo de errores 11000 y CastError, y un seed con datos de prueba.

@@ -1,5 +1,11 @@
 # Proyecto Semana 08: API Segura con RBAC y Capas de Seguridad
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Construir una API REST completamente segura que integre todas las capas de seguridad aprendidas en la semana: RBAC con roles, Helmet, CORS con whitelist, rate limiting diferenciado y sanitización de entradas — aplicadas a tu dominio asignado.
