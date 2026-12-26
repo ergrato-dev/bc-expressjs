@@ -58,7 +58,7 @@ Express is the most widely used HTTP framework in the Node.js ecosystem. This bo
 - 📜 [AI use policy](docs/uso-de-ia.md) (in Spanish): what to disclose, how to cite it and how it affects grading.
 - 📝 [`USO-IA.md` template](docs/plantillas/USO-IA.md) (in Spanish): copy it into every submission.
 
-This material was developed with the assistance of generative AI. The commit history records the participation of Claude (Anthropic). The bootcamp author is responsible for its content.
+This material was developed with the assistance of generative AI. The bootcamp author is responsible for its content.
 <!-- uso-ia:fin -->
 
 ---
